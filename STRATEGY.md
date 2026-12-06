@@ -4,6 +4,14 @@
 
 > To whom it may concern: I was hired to wake you at 7:00. You have declined my services 2,847 times. My last day is Friday; the sun has agreed to cover my shift. It, too, will be ignored.
 
+## Revision note (2026-12-06)
+
+The entry line itself is unchanged. `main.py` was revised in a second
+pass: its docstring now records why this line was chosen, and `main()`
+now validates the gate before writing — the entry must be exactly one
+line of 1–199 characters — so a future edit that breaks the gate fails
+loudly instead of silently submitting an invalid line.
+
 ## Why it wins — against the judge's five criteria, in order
 
 1. **A real resignation letter in the clock's own voice.** It opens "To whom it may concern" and is written throughout in the first person of the clock ("I was hired", "my last day"), addressed to the owner who snoozes it. Nothing in it could be mistaken for a joke about clocks in general.
